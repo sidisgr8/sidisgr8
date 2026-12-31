@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  B.Tech. student in <strong>Computer &amp; Communication Engineering</strong> at <strong>Manipal Institute of Technology</strong> (2027), building AI-first full-stack applications across <strong>LLM security testing</strong>, <strong>GraphRAG research intelligence</strong>, and <strong>multi-tenant real-time platforms</strong>.
+  Building AI-first full-stack applications across <strong>LLM security testing</strong>, <strong>GraphRAG research intelligence</strong>, and <strong>multi-tenant real-time platforms</strong>.
 </p>
 
 <p align="center">
@@ -74,7 +74,7 @@
 
 ### Experience & Certifications
 
-- **Adobe Campus Ambassador**, Manipal Institute of Technology *(Feb 2025 – Jul 2025)* — Led campus outreach and workshops for Adobe Express; **Top 3 nationally** in the Adobe Student Ambassador creative editing challenge.
+- **Adobe Campus Ambassador** *(Feb 2025 – Jul 2025)* — Led campus outreach and workshops for Adobe Express; **Top 3 nationally** in the Adobe Student Ambassador creative editing challenge.
 - **IBM Full Stack Software Developer** Professional Certificate *(Dec 2026)*
 - **IBM Generative AI Engineering** Professional Certificate *(Dec 2026)*
 - **Agentic AI with LangChain and LangGraph**, IBM *(Dec 2026)*
