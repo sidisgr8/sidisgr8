@@ -1,0 +1,27 @@
+<svg width="440" height="220" viewBox="0 0 440 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Stats for sidisgr8">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="100%" cy="0%" r="80%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="0.75" y="0.75" width="438.5" height="218.5" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1.5"/>
+  <rect x="1" y="1" width="438" height="218" rx="12" fill="url(#glow)"/>
+  <rect x="26" y="1" width="90" height="2.5" rx="1.25" fill="url(#accent)"/>
+
+  <text x="26" y="34" fill="#f0f6fc" font-size="15.5" font-weight="700" letter-spacing="-0.2">GitHub Activity</text>
+  <text x="414" y="34" fill="#64748b" font-size="11" font-weight="500" text-anchor="end">@sidisgr8</text>
+  <line x1="26" y1="46" x2="414" y2="46" stroke="#21262d" stroke-width="1"/>
+
+  <g transform="translate(26, 72)"><svg x="0" y="-12" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg><text x="24" y="0" fill="#94a3b8" font-size="13" font-weight="500">Contributions (1Y)</text><text x="388" y="0" fill="#f0f6fc" font-size="13.5" font-weight="700" text-anchor="end">174</text></g><g transform="translate(26, 97)"><svg x="0" y="-12" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v8M8 12h8M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z"/></svg><text x="24" y="0" fill="#94a3b8" font-size="13" font-weight="500">Commits (1Y)</text><text x="388" y="0" fill="#f0f6fc" font-size="13.5" font-weight="700" text-anchor="end">159</text></g><g transform="translate(26, 122)"><svg x="0" y="-12" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM6 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM13 6h3a2 2 0 0 1 2 2v7M6 9v12"/></svg><text x="24" y="0" fill="#94a3b8" font-size="13" font-weight="500">Pull Requests</text><text x="388" y="0" fill="#f0f6fc" font-size="13.5" font-weight="700" text-anchor="end">4</text></g><g transform="translate(26, 147)"><svg x="0" y="-12" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg><text x="24" y="0" fill="#94a3b8" font-size="13" font-weight="500">Public Repos (Owned)</text><text x="388" y="0" fill="#f0f6fc" font-size="13.5" font-weight="700" text-anchor="end">17</text></g><g transform="translate(26, 172)"><svg x="0" y="-12" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><text x="24" y="0" fill="#94a3b8" font-size="13" font-weight="500">Top Language</text><text x="388" y="0" fill="#f0f6fc" font-size="13.5" font-weight="700" text-anchor="end">TypeScript</text></g>
+
+  <text x="26" y="203" fill="#475569" font-size="10">Updated Dec 31, 2026 · Auto-synced via GitHub Actions</text>
+</svg>
