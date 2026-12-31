@@ -1,0 +1,82 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Siddharth Nair — Software engineer focused on AI safety, GraphRAG, and cloud-native apps">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b1018"/>
+      <stop offset="55%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0c1a1e"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#22d3ee"/>
+      <stop offset="65%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="82%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="55%" stop-color="#10b981" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#1e293b" stroke-width="0.7" stroke-opacity="0.55"/>
+    </pattern>
+    <clipPath id="card">
+      <rect width="900" height="220" rx="14"/>
+    </clipPath>
+    <style>
+      text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#card)">
+    <rect width="900" height="220" fill="url(#bg)"/>
+    <rect width="900" height="220" fill="url(#grid)"/>
+    <rect width="900" height="220" fill="url(#orb1)"/>
+
+    <!-- Faint decorative graph nodes connecting quietly on the right -->
+    <g stroke="#22d3ee" stroke-opacity="0.14" stroke-width="1">
+      <line x1="650" y1="40" x2="720" y2="75"/>
+      <line x1="720" y1="75" x2="800" y2="48"/>
+      <line x1="650" y1="180" x2="730" y2="148"/>
+      <line x1="730" y1="148" x2="835" y2="175"/>
+    </g>
+    <g fill="#10b981" fill-opacity="0.28">
+      <circle cx="650" cy="40" r="2.5"/>
+      <circle cx="800" cy="48" r="2.5"/>
+      <circle cx="650" cy="180" r="2.5"/>
+      <circle cx="835" cy="175" r="2.5"/>
+    </g>
+
+    <!-- Hexagonal "S" Monogram echoing avatar -->
+    <g transform="translate(742, 42) scale(1.05)">
+      <polygon points="60,2 112,32 112,92 60,122 8,92 8,32" fill="#0d1117" fill-opacity="0.72" stroke="url(#brand)" stroke-width="2.5"/>
+      <path d="M84 41L60 27L32 43V61L86 79V97L60 112L36 98" stroke="url(#brand)" stroke-width="11" stroke-linecap="square" stroke-linejoin="miter"/>
+      <path d="M84 41L60 27L32 43V61L86 79V97L60 112L36 98" stroke="#f0f6fc" stroke-opacity="0.22" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+    </g>
+
+    <!-- Left Typography Block -->
+    <g transform="translate(52, 56)">
+      <!-- Subtle pill badge -->
+      <rect x="0" y="-18" width="106" height="22" rx="11" fill="#111a24" stroke="#1e293b" stroke-width="1"/>
+      <circle cx="12" cy="-7" r="3.5" fill="#10b981"/>
+      <text x="22" y="-3" fill="#cbd5e1" font-size="11.5" font-weight="600" letter-spacing="0.2">@sidisgr8</text>
+
+      <text x="0" y="50" fill="#f8fafc" font-size="44" font-weight="800" letter-spacing="-1.2">Siddharth Nair</text>
+
+      <text x="0" y="84" fill="#94a3b8" font-size="16" font-weight="500">
+        Software Engineer — <tspan fill="#22d3ee" font-weight="600">AI Safety</tspan>, <tspan fill="#2dd4bf" font-weight="600">GraphRAG</tspan> &amp; <tspan fill="#10b981" font-weight="600">Cloud-Native Apps</tspan>
+      </text>
+
+      <text x="0" y="116" fill="#64748b" font-size="12.5" font-weight="500" letter-spacing="0.3">
+        Python  ·  TypeScript  ·  FastAPI  ·  React  ·  Docker  ·  Azure &amp; AWS
+      </text>
+    </g>
+
+    <!-- Bottom gradient accent line -->
+    <rect x="0" y="217" width="900" height="3" fill="url(#bar)"/>
+  </g>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="14" stroke="#21262d" stroke-width="1.5"/>
+</svg>
